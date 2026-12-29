@@ -86,24 +86,14 @@ This project helped me practice basic Windows troubleshooting and understand how
 **Status:** Completed<br>
 **Project Author:** Remas<br>
 **Project Screenshots:**<br>
+
 ## 7. Project Screenshots
 
-### 1. System Information
-### 2. IP Configuration
-![IP Configuration](Screenshots/ipconfig.webp)
+The following screenshots demonstrate the network troubleshooting tests performed during this project.
 
-### 3. Connectivity Test
-![Connectivity Test](Screenshots/ping.png)
-
-### 4. DNS Test
-![DNS Test](Screenshots/nslookup.png)
-
-### 5. Network Route
-![Network Route](Screenshots/tracert.png)
-
-### 6. DHCP Check
-![DHCP Check](Screenshots/dhcp.png)
-
-### 7. ARP Table
-![ARP Table](Screenshots/arp.png)## 7. Project Screenshots
-
+- [View IP Configuration](Screenshots/ipconfig.png)
+- [View Ping Test – IP Address](Screenshots/ping-ip.png)
+- [View Ping Test – Google](Screenshots/ping-google.png)
+- [View DNS Test](Screenshots/nslookup.png)
+- [View Traceroute Test](Screenshots/tracert.png)
+- [View ARP Table](Screenshots/arp-a.png)
