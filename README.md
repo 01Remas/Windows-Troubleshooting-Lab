@@ -26,7 +26,7 @@ In this project, I practiced using Windows Command Prompt to check system inform
 | `ipconfig` | Displays IP configuration. |
 | `ipconfig /all` | Shows detailed network settings and DHCP status. |
 | `ping` | Tests network connectivity. |
-| `nslookup` | Checks DNS resolution. |
+| `nslookup google.com` | Checks DNS resolution. |
 | `tracert` | Shows the route to a destination. |
 | `arp -a` | Displays IP and MAC address entries. |
 
@@ -49,7 +49,7 @@ In this project, I practiced using Windows Command Prompt to check system inform
 
 4. DNS Test
 
-* Command: `nslookup`
+* Command: `nslookup google.com`
 * Result: Successfully retrieved DNS information.
 
 5. Network Route
